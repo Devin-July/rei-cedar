@@ -103,7 +103,7 @@
     "sass": "^1.32.11",
     "sinon": "^11.1.0",
     "stylelint": "^16.10.0",
-    "stylelint-config-recommended-scss": "^14.1.0",
+    "stylelint-config-recommended-scss": "^15.0.1",
     "stylelint-config-standard-scss": "^13.1.0",
     "stylelint-scss": "^6.8.1",
     "ts-node": "^10.9.1",
